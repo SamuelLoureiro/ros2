@@ -1,0 +1,32 @@
+[0.666s] Invoking command in '/home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/build/py_ihm': PYTHONPATH=/home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/build/py_ihm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/install/py_ihm/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/build/py_ihm/build
+[0.974s] running develop
+[1.159s] Removing /home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/install/py_ihm/lib/python3.12/site-packages/py-ihm.egg-link (link to .)
+[1.189s] Invoked command in '/home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/build/py_ihm' returned '0': PYTHONPATH=/home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/build/py_ihm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/install/py_ihm/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/build/py_ihm/build
+[1.190s] Invoking command in '/home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/src/py_ihm': PYTHONPATH=/home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/build/py_ihm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/install/py_ihm/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py_ihm build --build-base /home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/build/py_ihm/build install --record /home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/build/py_ihm/install.log --single-version-externally-managed install_data --force
+[1.410s] running egg_info
+[1.424s] writing ../../build/py_ihm/py_ihm.egg-info/PKG-INFO
+[1.424s] writing dependency_links to ../../build/py_ihm/py_ihm.egg-info/dependency_links.txt
+[1.424s] writing entry points to ../../build/py_ihm/py_ihm.egg-info/entry_points.txt
+[1.424s] writing requirements to ../../build/py_ihm/py_ihm.egg-info/requires.txt
+[1.425s] writing top-level names to ../../build/py_ihm/py_ihm.egg-info/top_level.txt
+[1.450s] reading manifest file '../../build/py_ihm/py_ihm.egg-info/SOURCES.txt'
+[1.451s] writing manifest file '../../build/py_ihm/py_ihm.egg-info/SOURCES.txt'
+[1.451s] running build
+[1.451s] running build_py
+[1.451s] copying py_ihm/py_ihm.py -> /home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/build/py_ihm/build/lib/py_ihm
+[1.452s] running install
+[1.458s] running install_lib
+[1.469s] creating /home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/install/py_ihm/lib/python3.12/site-packages/py_ihm
+[1.469s] copying /home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/build/py_ihm/build/lib/py_ihm/py_ihm.py -> /home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/install/py_ihm/lib/python3.12/site-packages/py_ihm
+[1.469s] copying /home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/build/py_ihm/build/lib/py_ihm/__init__.py -> /home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/install/py_ihm/lib/python3.12/site-packages/py_ihm
+[1.469s] byte-compiling /home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/install/py_ihm/lib/python3.12/site-packages/py_ihm/py_ihm.py to py_ihm.cpython-312.pyc
+[1.470s] byte-compiling /home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/install/py_ihm/lib/python3.12/site-packages/py_ihm/__init__.py to __init__.cpython-312.pyc
+[1.471s] running install_data
+[1.471s] copying resource/py_ihm -> /home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/install/py_ihm/share/ament_index/resource_index/packages
+[1.471s] copying package.xml -> /home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/install/py_ihm/share/py_ihm
+[1.471s] running install_egg_info
+[1.483s] Copying ../../build/py_ihm/py_ihm.egg-info to /home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/install/py_ihm/lib/python3.12/site-packages/py_ihm-0.0.0-py3.12.egg-info
+[1.483s] running install_scripts
+[1.570s] Installing ihm_ros2 script to /home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/install/py_ihm/lib/py_ihm
+[1.570s] writing list of installed files to '/home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/build/py_ihm/install.log'
+[1.591s] Invoked command in '/home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/src/py_ihm' returned '0': PYTHONPATH=/home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/build/py_ihm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/install/py_ihm/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py_ihm build --build-base /home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/build/py_ihm/build install --record /home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/build/py_ihm/install.log --single-version-externally-managed install_data --force

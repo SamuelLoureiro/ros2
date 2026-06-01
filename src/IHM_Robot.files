@@ -1,0 +1,9 @@
+py_ihm/package.xml
+py_ihm/py_ihm/__init__.py
+py_ihm/py_ihm/py_ihm.py
+py_ihm/resource/py_ihm
+py_ihm/setup.cfg
+py_ihm/setup.py
+py_ihm/test/test_copyright.py
+py_ihm/test/test_flake8.py
+py_ihm/test/test_pep257.py

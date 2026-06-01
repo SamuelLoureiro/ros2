@@ -1,0 +1,17 @@
+running develop
+running egg_info
+writing py_ihm.egg-info/PKG-INFO
+writing dependency_links to py_ihm.egg-info/dependency_links.txt
+writing entry points to py_ihm.egg-info/entry_points.txt
+writing requirements to py_ihm.egg-info/requires.txt
+writing top-level names to py_ihm.egg-info/top_level.txt
+reading manifest file 'py_ihm.egg-info/SOURCES.txt'
+writing manifest file 'py_ihm.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/install/py_ihm/lib/python3.12/site-packages/py-ihm.egg-link (link to .)
+Installing ihm_ros2 script to /home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/install/py_ihm/lib/py_ihm
+
+Installed /home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/build/py_ihm
+running symlink_data
+symbolically linking /home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/build/py_ihm/resource/py_ihm -> /home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/install/py_ihm/share/ament_index/resource_index/packages
+symbolically linking /home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/build/py_ihm/package.xml -> /home/samuel/Documentos/ENIB/SEN/IHM_ROBO/pyqt_ihm_ros2_ws/install/py_ihm/share/py_ihm
